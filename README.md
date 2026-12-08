@@ -13,13 +13,6 @@
 
 ---
 
-```go
-logan := Gopher{level: 5}
-logan.writeBackend()
-```
-
----
-
 ### 🧑‍💻 About Me
 
 - 🎓 后端开发，Go 为主，Python 常用
@@ -66,7 +59,6 @@ logan.writeBackend()
 ![Next.js](https://img.shields.io/badge/next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/react-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Electron](https://img.shields.io/badge/electron-47848F?style=flat-square&logo=electron&logoColor=white)
-![Slint](https://img.shields.io/badge/slint-2379F4?style=flat-square&logo=slint&logoColor=white)
 
 </td>
 <td align="center" width="50%">
